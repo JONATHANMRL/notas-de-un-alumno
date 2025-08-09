@@ -1,0 +1,28 @@
+:root{
+  --bg:#9adcea; --card:#ffffff; --text:#274bd8; --muted:#6b7280;
+  --primary:#1dacd8; --primary-dark:#1e9caf; --ring:#93c5fd;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:system-ui,Segoe UI,Roboto,Ubuntu;color:var(--text);background:var(--bg);}
+.container{max-width:1000px;margin:0 auto;padding:24px}
+header h1{margin:0 0 6px;font-size:36px}
+header p{margin:0 0 20px;color:var(--muted)}
+.menu{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin:18px 0 10px}
+.menu a,.menu button{
+  background:var(--primary); color:#fff; border:none; border-radius:10px; padding:12px 18px; font-weight:700;
+  text-decoration:none; box-shadow:0 6px 16px rgba(87, 200, 132, 0.2); cursor:pointer;
+}
+.menu a:hover,.menu button:hover{ background:var(--primary-dark) }
+.card{background:var(--card); border-radius:14px; padding:18px; box-shadow:0 8px 24px rgba(211, 127, 127, 0.06); border:1px solid #e5e7eb}
+.form-row{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+label{font-weight:600}
+input,select{ width:100%; padding:12px; border-radius:10px; border:1px solid #e5e7eb; font-size:16px; outline:none; }
+input:focus,select:focus{border-color:var(--ring); box-shadow:0 0 0 4px rgba(147,197,253,.35)}
+button.primary{background:var(--primary); color:#fff; border:none; padding:12px 16px; border-radius:10px}
+.result{background:#f9fafb; border:1px dashed #d1d5db; padding:12px; border-radius:10px; white-space:pre-wrap}
+.toplink{display:inline-block;margin-top:10px}
+.table{width:100%; border-collapse:collapse}
+.table th,.table td{border:1px solid #e5e7eb; padding:8px; text-align:left}
+.badge{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:4px 10px;font-size:12px}
+.note{color:#ca9255; font-size:14px}
